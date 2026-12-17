@@ -30,6 +30,19 @@ This is an interface compatibility range, not a claim that every release was tes
 
 ## Installation
 
+### Option 1: Install from the DSH interface (recommended)
+
+Open **DSH → Plugins → Add plugin**, then install and enable these packages in order:
+
+| Plugin | Enter in **Add plugin** |
+| --- | --- |
+| DSH-IM (skip if already installed) | `@xmanrui/dsh-im` |
+| Encrypted startup notifications | `github:Annaabdullayeva/dsh-encrypted-notify` |
+
+You do not need to clone the repository manually. If you already installed a local copy of the same bundle, remove it before installing from GitHub. Refresh the page after installation; if the settings entry does not appear, restart DSH Web.
+
+### Option 2: Install a local checkout from the terminal
+
 Run these commands on the DSH Web host. You need Git and pnpm available to DSH (`pnpm --version` is a useful check). If needed, install and enable DSH-IM first:
 
 ```sh

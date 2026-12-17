@@ -30,6 +30,19 @@ DeepSeek Harness Web 启动后，自动取得含登录令牌的局域网网址�
 
 ## 安装
 
+### 方法一：在 DSH 界面安装（推荐）
+
+打开 **DSH → 插件 → 添加插件**，依次安装并启用以下两项：
+
+| 插件 | 在「添加插件」中输入 |
+| --- | --- |
+| DSH-IM（已安装可跳过） | `@xmanrui/dsh-im` |
+| 加密上线通知 | `github:Annaabdullayeva/dsh-encrypted-notify` |
+
+这个方法无需手动克隆仓库。如果已有同名的本地安装包，请先移除旧包，再从 GitHub 安装。安装后刷新网页；如果设置入口未出现，重启 DSH Web。
+
+### 方法二：在终端安装本地源码
+
 在运行 DSH Web 的设备上执行。需要 Git，并确保 DSH 能调用 pnpm（终端可用 `pnpm --version` 检查）。先安装并启用 DSH-IM（已有可跳过）：
 
 ```sh
