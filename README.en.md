@@ -6,11 +6,11 @@ Get your DeepSeek Harness Web sign-in link after startup. The plugin encrypts th
 
 ## Screenshots
 
-![Encrypted startup notifications in Settings](docs/screenshots/settings-entry.png)
+![Encrypted startup notifications in Settings](docs/screenshots/settings-entry.en.png)
 
 Manage delivery targets, the offline decryptor, recipient verification, startup delivery and advanced settings under **Settings → Encrypted startup notifications**.
 
-![Encrypted startup notifications settings panel](docs/screenshots/plugin-panel.jpg)
+![Encrypted startup notifications settings panel](docs/screenshots/plugin-panel.en.png)
 
 ## Why this exists
 
