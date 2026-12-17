@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-encrypted-notify
+      name: dsh-encrypted-notify
+      config: {}

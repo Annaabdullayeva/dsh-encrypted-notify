@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Encrypted startup notifications",
+    "description": "In Settings, select a DSH-IM bot and target, download the offline decryptor containing the key and verify a test message. Optionally send an encrypted sign-in link when DSH Web starts. Use only on trusted networks."
+  }
+}
