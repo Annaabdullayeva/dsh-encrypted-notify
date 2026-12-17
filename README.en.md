@@ -4,6 +4,14 @@
 
 Get your DeepSeek Harness Web sign-in link after startup. The plugin encrypts the LAN URL and its launch token locally with AES-256-GCM by default, sends the ciphertext through your existing DSH-IM bot, and provides a standalone offline HTML decryptor.
 
+## Screenshots
+
+![Encrypted startup notifications in Settings](docs/screenshots/settings-entry.png)
+
+Manage delivery targets, the offline decryptor, recipient verification, startup delivery and advanced settings under **Settings → Encrypted startup notifications**.
+
+![Encrypted startup notifications settings panel](docs/screenshots/plugin-panel.jpg)
+
 ## Why this exists
 
 Say you run DSH Web on a headless server: a Raspberry Pi, a NAS, or a repurposed Android phone. The LAN address can change after a reboot, and DSH issues a new launch token. You don't want to SSH in just to find the new URL, and you don't want a messaging provider to read a link that can sign in to your server.
